@@ -1,4 +1,3 @@
-# Produck #
 Fully-functional smart live-chat with built-in shop system, converting conversations to FAQ, to support SEO, content and social media marketing.
 
 # Description #
